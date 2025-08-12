@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>{{ room.title }}</h3>
+<p>{{ room.description }}</p>
+<div class="card">
+  <div class="card-body">
+    <p>Terminal / Container session will be embedded here (MVP: link to start session).</p>
+    <a class="btn btn-primary" href="#">Start Lab</a>
+  </div>
+</div>
+{% endblock %}

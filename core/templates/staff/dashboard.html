@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Staff Dashboard</h2>
+<table class="table table-striped">
+  <thead>
+    <tr><th>Student</th><th>Points</th><th>Actions</th></tr>
+  </thead>
+  <tbody>
+    {% for s in students %}
+      <tr>
+        <td>{{ s.user.username }}</td>
+        <td>{{ s.points }}</td>
+        <td><a href="#" class="btn btn-sm btn-outline-primary">View Activity</a></td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
